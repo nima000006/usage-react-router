@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "git": {
+    "deploymentEnabled": {
+      "review/spa-direct-routes": false
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/menu",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cart",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/order/new",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/order/:orderId",
+      "destination": "/index.html"
+    }
+  ]
+}
